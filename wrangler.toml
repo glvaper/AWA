@@ -5,3 +5,5 @@ compatibility_date = "2025-11-04"
 [[kv_namespaces]]
 binding = "KV"
 id = "bc19c0b77a384e608990be60115b7641"
+
+# deploy trigger 2026-12-26
